@@ -2,4 +2,6 @@ Met HyperText Markup Language (afgekort HTML) leg je de basis van elke website, 
 
 Tevens bevat HTML enkele complexere elementen zoals tabellen, formulieren of speelbare videobestanden. HTML5, de nieuwste versie van HTML, voegt een aantal belangrijke mogelijkheden toe waardoor het schrijven van correcte HTML code belangrijker dan ooit is geworden.
 
+---
+
 ![HTML course on a Macbook](https://codecrashers.nl/img/macbooks/macbook-1.png)
